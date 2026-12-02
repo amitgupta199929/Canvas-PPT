@@ -1,7 +1,13 @@
 https://learn.microsoft.com/en-us/partner-center/marketplace-offers/deprecate-vm
 
 
-
+The safer approach is:
+Create a new RHEL 9.6 VM in an isolated test network.
+Keep its new OS disk unchanged.
+Attach a copy of the restored CIS OS disk as a data disk.
+Mount it and recover the application configuration, files and data.
+Rebuild or migrate the application onto the new RHEL VM, then validate it.
+This preserves the restored backup disk and keeps production untouched. It does mean this tests the application after migration, not a direct boot of the original CIS backup.
 
 ---
 - name: Configure Linux account on Red Hat servers
