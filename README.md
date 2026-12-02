@@ -1,3 +1,7 @@
+https://learn.microsoft.com/en-us/partner-center/marketplace-offers/deprecate-vm
+
+
+
 
 ---
 - name: Configure Linux account on Red Hat servers
